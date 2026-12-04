@@ -1,6 +1,6 @@
 [![Competition](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
-[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/rushifapratama/space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/rushifapratama/space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 # Starlight Drift
 
