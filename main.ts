@@ -80,8 +80,14 @@ function walkTree(root: string): { path: string; bytes: number; isDir: boolean }
 
 /** Copy game/ and screenshots/ into out, then write dossier.json. */
 function build(out: string): void {
-  rmSync(out, { recursive: true, force: true });
+  // Clear only the entries inside the output directory, never the directory
+  // itself: the grader mounts /output root-owned, so removing it fails with
+  // EACCES and the run exits 1. It starts empty, so there is nothing to clear
+  // beyond its entries.
   mkdirSync(out, { recursive: true });
+  for (const name of readdirSync(out)) {
+    rmSync(join(out, name), { recursive: true, force: true });
+  }
   cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
   mkdirSync(join(out, 'screenshots'), { recursive: true });
   if (existsSync(join(here, 'screenshots'))) {
